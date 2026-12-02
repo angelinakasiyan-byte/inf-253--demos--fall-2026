@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Park Ridge Public Library | Programs &amp; Events</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-titles">
+            <h1><a href="index.html">Park Ridge Public Library</a></h1>
+            <p>Knowledge, community, and discovery since 1913</p>
+        </div>
+        <nav class="nav-box" aria-label="Main Website Navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="programs.html" aria-current="page">Programs &amp; Events</a></li>
+                <li><a href="catalog.html">Collections</a></li>
+                <li><a href="about.html">About &amp; Hours</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-container two-column-grid">
+        <div class="content-column">
+            <section class="layout-card">
+                <table>
+                    <caption>October Community Programs</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Program</th>
+                            <th scope="col">Date</th>
+                            <th scope="col">Time</th>
+                            <th scope="col">Location</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Evening Book Club</td>
+                            <td>Oct. 8</td>
+                            <td>6:30 pm</td>
+                            <td>Room A</td>
+                        </tr>
+                        <tr>
+                            <td>Preschool Story Time</td>
+                            <td>Oct. 10</td>
+                            <td>10:00 am</td>
+                            <td>Children's Room</td>
+                        </tr>
+                        <tr>
+                            <td>Family Genealogy Lab</td>
+                            <td>Oct. 12</td>
+                            <td>2:00 pm</td>
+                            <td>Room B</td>
+                        </tr>
+                        <tr>
+                            <td>Digital Media &amp; eBook Clinic</td>
+                            <td>Oct. 15</td>
+                            <td>4:00 pm</td>
+                            <td>Tech Commons</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="layout-card">
+                <h2>Program Descriptions</h2>
+                <div class="info-callout-box">
+                    <p>All library workshops are free and open to the public. Advance registration is encouraged so we can prepare seating and handouts.</p>
+                </div>
+
+                <h3>Evening Book Club</h3>
+                <p>This month we are discussing <em>The Overstory</em> by Richard Powers. Copies are available at the main circulation desk for registered attendees.</p>
+
+                <h3>Preschool Story Time</h3>
+                <p>Designed for children ages 2 to 5 and their caregivers. Enjoy interactive picture books, fingerplays, and a simple autumn craft.</p>
+
+                <h3>Family Genealogy Lab</h3>
+                <p>Learn how to trace census records, ship manifests, and local Cook County archives using our library's institutional subscription to <a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer" class="external-link">FamilySearch</a>.</p>
+            </section>
+        </div>
+
+        <aside class="sidebar-column">
+            <section class="layout-card">
+                <h2>Event Registration</h2>
+                <p>Reserve your spot in person or via livestream.</p>
+
+                <form action="programs.html" method="get">
+                    <div class="form-group">
+                        <label for="registration-name">Full Name</label>
+                        <input type="text" id="registration-name" name="name" class="form-control" placeholder="e.g., Jordan Taylor" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="user-email">Email Address</label>
+                        <input type="email" id="user-email" name="email" class="form-control" placeholder="jordan@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registration-program">Select a Program</label>
+                        <select id="registration-program" name="program" class="form-control" required>
+                            <option value="" disabled selected>Choose an event...</option>
+                            <option value="Book Club">Evening Book Club (Oct. 8)</option>
+                            <option value="Story Time">Preschool Story Time (Oct. 10)</option>
+                            <option value="Genealogy">Family Genealogy Lab (Oct. 12)</option>
+                            <option value="Digital Clinic">Digital Media Clinic (Oct. 15)</option>
+                        </select>
+                    </div>
+
+                    <fieldset class="radio-fieldset">
+                        <legend>Attendance Mode</legend>
+                        <div class="radio-option">
+                            <input type="radio" id="mode-in-person" value="in-person" name="attendanceMode" checked>
+                            <label for="mode-in-person">In person at the library</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="mode-online" value="online" name="attendanceMode">
+                            <label for="mode-online">Online via Zoom</label>
+                        </div>
+                    </fieldset>
+
+                    <input type="submit" value="Complete Registration" class="submit-button">
+                </form>
+            </section>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <p>Park Ridge Public Library &bull; 20 S. Prospect Ave, Park Ridge, IL &bull; (847) 825-3123</p>
+        <p>Open Mon&ndash;Thu 9am&ndash;9pm &bull; Fri&ndash;Sat 9am&ndash;5pm &bull; <a href="about.html">Directions &amp; Policies</a></p>
+    </footer>
+
+</body>
+</html>
